@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:27:11Z",
+ "generated": "2026-11-29T06:20:55Z",
  "latest": {
   "pravo-vologda|russia/vologda/acts": {
    "attempt": 1,
@@ -13,31 +13,25 @@
    },
    "census": {
     "checked": 2635,
-    "current": 2634,
+    "current": 2635,
     "gone": 0,
-    "held": 2634,
-    "newest_in_repo": "2026-11-26",
-    "pending": 1,
-    "repo": 2634,
+    "held": 2635,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 2635,
     "source_in_scope": 2635
    },
-   "check_id": "ru-pravo-vologda-20261128T061644Z",
-   "commits": {
-    "count": 2,
-    "from": "c7441d81a4cc3c05e341ccb883a37ac5a63be427",
-    "to": "2230d7f33471d303c57642959bdb7ec95df145bb"
-   },
+   "check_id": "ru-pravo-vologda-20261129T060950Z",
+   "commits": null,
    "corpus": "russia/vologda/acts",
    "error": null,
-   "finished": "2026-11-28T06:18:11Z",
+   "finished": "2026-11-29T06:11:27Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region35: 2635 law-type documents listed (every page read); 2634 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region35: 2635 law-type documents listed (every page read); 2635 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "3500202611270004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -45,28 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "3500202611270004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2635 law-type documents in block region35; newest published 2026-11-27",
    "source": "pravo-vologda",
-   "started": "2026-11-28T06:16:44Z",
+   "started": "2026-11-29T06:09:50Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
