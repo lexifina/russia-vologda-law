@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Vologda Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-30 06:09 UTC, Vologda Oblast: Official Internet Portal of Legal Information (region35): 17 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-01 06:24 UTC, Vologda Oblast: Official Internet Portal of Legal Information (region35): 17 addresses read; 8 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Vologda Oblast: Official Internet Portal of Legal Information (region35)](http://publication.pravo.gov.ru/documents/block/region35) | `zakony-<year>/` | daily | 2026-11-30 06:09 UTC | no change | watched |
+| [Vologda Oblast: Official Internet Portal of Legal Information (region35)](http://publication.pravo.gov.ru/documents/block/region35) | `zakony-<year>/` | daily | 2026-12-01 06:24 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 06:23](checks/2026-12.md#ru-pravo-vologda-20261201t062309z) | pravo-vologda | 17 | 8 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-vologda-law/compare/951f617f5adc...a5f796a86f22) |
 | [2026-11-30 06:08](checks/2026-11.md#ru-pravo-vologda-20261130t060824z) | pravo-vologda | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 06:09](checks/2026-11.md#ru-pravo-vologda-20261129t060950z) | pravo-vologda | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:16](checks/2026-11.md#ru-pravo-vologda-20261128t061644z) | pravo-vologda | 17 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-vologda-law/compare/c7441d81a4cc...2230d7f33471) |
