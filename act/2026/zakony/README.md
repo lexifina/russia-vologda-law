@@ -1,6 +1,6 @@
 # Vologda Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 31 versions, from 2026-01-30 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region35>
+Законы 2026 · 32 versions, from 2026-01-30 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region35>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -150,3 +150,11 @@
 | Закон № 6214-ОЗ | [6214-oz.md](6214-oz.md) | 1 | 2026-11-25 |
 | Закон № 6215-ОЗ | [6215-oz.md](6215-oz.md) | 1 | 2026-11-26 |
 | Закон № 6216-ОЗ | [6216-oz.md](6216-oz.md) | 1 | 2026-11-27 |
+| Закон № 6217-ОЗ | [6217-oz.md](6217-oz.md) | 1 | 2026-11-30 |
+| Закон № 6218-ОЗ | [6218-oz.md](6218-oz.md) | 1 | 2026-11-30 |
+| Закон № 6219-ОЗ | [6219-oz.md](6219-oz.md) | 1 | 2026-11-30 |
+| Закон № 6220-ОЗ | [6220-oz.md](6220-oz.md) | 1 | 2026-11-30 |
+| Закон № 6221-ОЗ | [6221-oz.md](6221-oz.md) | 1 | 2026-11-30 |
+| Закон № 6222-ОЗ | [6222-oz.md](6222-oz.md) | 1 | 2026-11-30 |
+| Закон № 6223-ОЗ | [6223-oz.md](6223-oz.md) | 1 | 2026-11-30 |
+| Закон № 6224-ОЗ | [6224-oz.md](6224-oz.md) | 1 | 2026-11-30 |

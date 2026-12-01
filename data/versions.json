@@ -3553,12 +3553,21 @@
     },
     {
      "from": "2026-11-27",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-11-29",
+     "status": "replaced",
      "text_as_of": null,
      "units": 146,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region35",
      "sha256": "be900ec383ade0d421389f92894a340dde91e5900679f12ec8d459a01cd3c258"
+    },
+    {
+     "from": "2026-11-30",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 154,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region35",
+     "sha256": "54c852040e1700956aedfbf6e7bd9a6849c8f8752551f2f2287d46d18776cb46"
     }
    ]
   }
