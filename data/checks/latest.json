@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:35:15Z",
+ "generated": "2026-12-02T06:19:16Z",
  "latest": {
   "pravo-vologda|russia/vologda/acts": {
    "attempt": 1,
@@ -13,38 +13,25 @@
    },
    "census": {
     "checked": 2643,
-    "current": 2635,
+    "current": 2643,
     "gone": 0,
-    "held": 2635,
-    "newest_in_repo": "2026-11-27",
-    "pending": 8,
-    "repo": 2635,
+    "held": 2643,
+    "newest_in_repo": "2026-11-30",
+    "pending": 0,
+    "repo": 2643,
     "source_in_scope": 2643
    },
-   "check_id": "ru-pravo-vologda-20261201T062309Z",
-   "commits": {
-    "count": 2,
-    "from": "951f617f5adc0ceb33563be888bc9851b1aad28e",
-    "to": "a5f796a86f220fb65ef4f4278b57eae7aa9b7b30"
-   },
+   "check_id": "ru-pravo-vologda-20261202T060859Z",
+   "commits": null,
    "corpus": "russia/vologda/acts",
    "error": null,
-   "finished": "2026-12-01T06:24:55Z",
+   "finished": "2026-12-02T06:09:57Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region35: 2643 law-type documents listed (every page read); 2635 held here; 8 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region35: 2643 law-type documents listed (every page read); 2643 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "3500202611300005",
-     "3500202611300006",
-     "3500202611300007",
-     "3500202611300009",
-     "3500202611300012",
-     "3500202611300014",
-     "3500202611300015",
-     "3500202611300016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -52,35 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "3500202611300005",
-     "3500202611300006",
-     "3500202611300007",
-     "3500202611300009",
-     "3500202611300012",
-     "3500202611300014",
-     "3500202611300015",
-     "3500202611300016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2643 law-type documents in block region35; newest published 2026-11-30",
    "source": "pravo-vologda",
-   "started": "2026-12-01T06:23:09Z",
+   "started": "2026-12-02T06:08:59Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261201-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
