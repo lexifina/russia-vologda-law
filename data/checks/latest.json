@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:19:17Z",
+ "generated": "2026-12-05T06:37:25Z",
  "latest": {
   "pravo-vologda|russia/vologda/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2643,
     "source_in_scope": 2643
    },
-   "check_id": "ru-pravo-vologda-20261204T060851Z",
+   "check_id": "ru-pravo-vologda-20261205T062722Z",
    "commits": null,
    "corpus": "russia/vologda/acts",
    "error": null,
-   "finished": "2026-12-04T06:09:53Z",
+   "finished": "2026-12-05T06:28:20Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region35: 2643 law-type documents listed (every page read); 2643 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2643 law-type documents in block region35; newest published 2026-11-30",
    "source": "pravo-vologda",
-   "started": "2026-12-04T06:08:51Z",
+   "started": "2026-12-05T06:27:22Z",
    "unexplained": 0,
    "update": {
     "parts": []
