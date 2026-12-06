@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Vologda Oblast: Official Internet Portal of Legal Information (region35) · `russia/vologda/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 06:28 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-06 06:16 UTC**.
 - Acts held here: 2 643; current at the source: 2 643; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
