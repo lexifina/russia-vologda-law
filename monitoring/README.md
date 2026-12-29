@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Vologda Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:11 UTC, Vologda Oblast: Official Internet Portal of Legal Information (region35): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:06 UTC, Vologda Oblast: Official Internet Portal of Legal Information (region35): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ru-pravo-vologda-20261229t150607z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:06](checks/2026-12.md#ru-pravo-vologda-20261229t140613z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:06](checks/2026-12.md#ru-pravo-vologda-20261229t130601z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ru-pravo-vologda-20261229t120827z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:06](checks/2026-12.md#ru-pravo-vologda-20261229t110602z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:05](checks/2026-12.md#ru-pravo-vologda-20261229t100559z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:05](checks/2026-12.md#ru-pravo-vologda-20261229t080556z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:12](checks/2026-12.md#ru-pravo-vologda-20261229t051217z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:11](checks/2026-12.md#ru-pravo-vologda-20261226t211116z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:06](checks/2026-12.md#ru-pravo-vologda-20261223t080652z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:12](checks/2026-12.md#ru-pravo-vologda-20261223t051239z) | pravo-vologda | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:08](checks/2026-12.md#ru-pravo-vologda-20261202t060859z) | pravo-vologda | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 06:23](checks/2026-12.md#ru-pravo-vologda-20261201t062309z) | pravo-vologda | 17 | 8 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-vologda-law/compare/951f617f5adc...a5f796a86f22) |
 | [2026-11-30 06:08](checks/2026-11.md#ru-pravo-vologda-20261130t060824z) | pravo-vologda | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 06:09](checks/2026-11.md#ru-pravo-vologda-20261129t060950z) | pravo-vologda | 17 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 06:16](checks/2026-11.md#ru-pravo-vologda-20261128t061644z) | pravo-vologda | 17 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-vologda-law/compare/c7441d81a4cc...2230d7f33471) |
-| [2026-11-27 06:02](checks/2026-11.md#ru-pravo-vologda-20261127t060238z) | pravo-vologda | 17 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-vologda-law/compare/8df70c08616d...d570d417d80a) |
 
 ## Check it yourself
 
